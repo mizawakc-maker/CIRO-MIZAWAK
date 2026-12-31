@@ -1,0 +1,6 @@
+{
+  "name": "Ciro Mizawak - Piloto Oficial de Karting Entrerriano",
+  "description": "Sitio web oficial y dossier de patrocinio de Ciro Mizawak, piloto de Karting Entrerriano categoría Junior A en Paraná, Entre Ríos. Trayectoria, logros y propuesta comercial para marcas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
